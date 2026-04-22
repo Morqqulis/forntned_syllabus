@@ -1,0 +1,23 @@
+{
+  "name": "frontend-syllabus-generator",
+  "version": "1.0.0",
+  "description": "Генератор программы курса Frontend разработки",
+  "main": "generate-syllabus.ts",
+  "scripts": {
+    "build": "tsx generate-syllabus.ts",
+    "generate": "tsx generate-syllabus.ts"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "docx": "^8.5.0",
+    "image-size": "^1.0.2"
+  },
+  "devDependencies": {
+    "@types/node": "^20.11.0",
+    "tsx": "^4.7.0",
+    "typescript": "^5.3.3"
+  }
+}
+
